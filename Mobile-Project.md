@@ -6,3 +6,4 @@ Mobile Project
 | 2h 23.11.16 (merkit karttaan) | 5h 16.11.16 (cassandra kirjasto/dependency/rest)  |
 | 5h 25.11.2016 valikot UI/karttalogiikka | 3h 21.11.16 (rest) |
 | | 5h 22.11.16 (rest) |
+| | 6h 26.11.16 (rest) |
