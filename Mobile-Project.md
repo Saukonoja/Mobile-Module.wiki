@@ -7,5 +7,6 @@ Mobile Project
 | 5h 25.11.2016 valikot UI/karttalogiikka | 3h 21.11.16 (rest) |
 | 5h 26.11.2016 menujen viimeistely/tyylittely | 5h 22.11.16 (rest) |
 | 2h 29.11.2016 koodin siistiminen/kommentointi | 5h 25.11.16 (rest) |
-| | 3h 26.11.16 (rest) |
+| 2h 30.11.2016 asynctask/koodin siistiminen | 3h 26.11.16 (rest) |
 | | 1h 27.11.16 (rest) |
+| | 2h 28.11.16 (rest/httprequest) |
