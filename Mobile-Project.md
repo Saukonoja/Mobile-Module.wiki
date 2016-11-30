@@ -8,5 +8,5 @@ Mobile Project
 | 5h 26.11.2016 menujen viimeistely/tyylittely | 5h 22.11.16 (rest/http-get/json) |
 | 2h 29.11.2016 koodin siistiminen/kommentointi | 5h 25.11.16 (rest/http-post/json) |
 | 2h 30.11.2016 asynctask/koodin siistiminen | 3h 26.11.16 (rest/http-post/json) |
-| | 1h 27.11.16 (rest/http-post/android) |
+| 5h 30.11.2016 kartan merkkien muokkaus/gps logiikka| 1h 27.11.16 (rest/http-post/android) |
 | | 2h 28.11.16 (rest/httprequest) |
