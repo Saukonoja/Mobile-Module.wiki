@@ -11,4 +11,5 @@ Mobile Project
 | 5h 30.11.2016 kartan merkkien muokkaus/gps logiikka| 1h 27.11.16 (rest/http-post/android) |
 | 2h 1.12.2016 karttaikonien muokkaus/sekä koodin kommentointi | 2h 28.11.16 (rest/httprequest) |
 |  | 2h 5.12.16 tutkimista ja testailua datan lähettämisestä näyttö sammuneena |
-|  | 2h 6.12.16 kommentointia ja lopputestausta |
+|  | 3h 6.12.16 kommentointia, REST AWS:ään ja lopputestausta |
+|Yhteensä 31 h| Yhteensä 32 h |
