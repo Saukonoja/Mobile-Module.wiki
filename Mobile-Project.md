@@ -9,4 +9,4 @@ Mobile Project
 | 2h 29.11.2016 koodin siistiminen/kommentointi | 5h 25.11.16 (rest/http-post/json) |
 | 2h 30.11.2016 asynctask/koodin siistiminen | 3h 26.11.16 (rest/http-post/json) |
 | 5h 30.11.2016 kartan merkkien muokkaus/gps logiikka| 1h 27.11.16 (rest/http-post/android) |
-| | 2h 28.11.16 (rest/httprequest) |
+| 2h 1.12.2016 karttaikonien muokkaus/sekä koodin kommentointi | 2h 28.11.16 (rest/httprequest) |
